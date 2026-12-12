@@ -1,0 +1,15 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+
+.venv/
+.env
+.env.*
+__pycache__/
+*.pyc
+*.bak
+*.before-registration
+*.order-backup
+.bootdev.yaml
